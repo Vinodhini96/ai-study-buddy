@@ -1,0 +1,8 @@
+{
+  "name": "Buddy — Agentic AI Study Helper",
+  "description": "An interactive, child-friendly AI Study Buddy for Classes 6, 7, and 8 that teaches how Agentic AI chooses and uses tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
